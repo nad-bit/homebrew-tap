@@ -1,13 +1,13 @@
 cask "mino" do
-  version "2.4.2"
+  version "2.4.3"
 
   on_arm do
-    sha256 "68b72f6c73d4e1458af501d0a0bfd7205c11e10d89b38a9434dec09875cb5c3d"
+    sha256 "44dc426279629c03fc8c346e9b4403e596c5e7f50f845db1ca7a9b7a4c911bc5"
     url "https://github.com/nad-bit/Mino/releases/download/v#{version}/Mino_v#{version}_AppleSilicon.zip"
   end
 
   on_intel do
-    sha256 "32c8f34791581e4308b60194030217a587d99a406edd5df9d93e4e1a49cfea56"
+    sha256 "76d98ef6c702a51b3c9092b1d38e3b9a7dfada454cb9e1ba35a9658b756c5e9e"
     url "https://github.com/nad-bit/Mino/releases/download/v#{version}/Mino_v#{version}_Intel.zip"
   end
 
